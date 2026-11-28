@@ -2,6 +2,14 @@
 
 All notable changes to `livewire-datatables` will be documented in this file
 
+## 4.0.3 ( 2026-11-28 )
+
+### What's Changed
+
+- Raise the supported Laravel minimums to 12.74.0 and 13.44.1 for the November security fixes.
+- Require the full patched Laravel framework for Testbench and audit resolved CI lockfiles on both supported Laravel branches.
+- Document the incorrect source revision in the Illuminate validation 13.44.1 split tag and distinguish it from the patched full framework.
+
 ## 4.0.2 ( 2026-11-13 )
 
 ### What's Changed
