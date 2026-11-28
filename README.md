@@ -28,13 +28,15 @@ Build searchable, sortable, filterable and editable admin tables with Laravel, L
 ## Requirements and compatibility
 
 - PHP 8.3+
-- [Laravel 12 or 13](https://laravel.com/docs/13.x)
+- [Laravel 12.74+ or 13.44.1+](https://laravel.com/docs/13.x)
 - [Livewire 4.3.5+](https://livewire.laravel.com/)
 - Laravel Excel 4.x
 - [Tailwind](https://tailwindcss.com/)
 - [Alpine.js](https://alpinejs.dev/)
 
 Laravel Excel 4 and PhpSpreadsheet 5 are required for exports. Laravel Excel 3 and PhpSpreadsheet 1.30.x are intentionally unsupported because the old spreadsheet branch has active security advisories.
+
+The test suite uses the full patched Laravel framework through Testbench. For applications installing individual Illuminate components, do not treat the `illuminate/validation` 13.44.1 split tag as proof of the patched code: it points to the same source commit as 13.43.0 ([upstream issue](https://github.com/laravel/framework/issues/62643)). Verify the source revision or use the full patched framework.
 
 ## Installation
 

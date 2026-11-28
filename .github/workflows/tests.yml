@@ -16,12 +16,12 @@ jobs:
       matrix:
         include:
           - php: '8.3'
-            laravel: '^12.0'
+            laravel: '^12.74'
             testbench: '^10.0'
             phpunit: '^11.0|^12.0'
             excel: '^4.0'
           - php: '8.4'
-            laravel: '^13.23'
+            laravel: '^13.44.1'
             testbench: '^11.0'
             phpunit: '^12.0'
             excel: '^4.0'
@@ -40,6 +40,9 @@ jobs:
           "illuminate/support:${{ matrix.laravel }}"
           "maatwebsite/excel:${{ matrix.excel }}"
 
+      - name: Select patched framework for Testbench
+        run: composer require --dev --no-update "laravel/framework:${{ matrix.laravel }}"
+
       - name: Select test dependencies
         run: >-
           composer require --dev --no-update
@@ -51,6 +54,9 @@ jobs:
 
       - name: Run tests
         run: composer test -- --do-not-cache-result
+
+      - name: Audit locked dependencies
+        run: composer audit --locked --abandoned=report
 
   browser:
     runs-on: ubuntu-latest
