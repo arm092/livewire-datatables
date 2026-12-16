@@ -2,6 +2,13 @@
 
 All notable changes to `livewire-datatables` will be documented in this file
 
+## 4.0.4 ( 2026-12-16 )
+
+### What's Changed
+
+- Require [Livewire 4.4.13](https://github.com/livewire/livewire/releases/tag/v4.4.13) or later in the 4.x series for the December security fixes.
+- Refresh any open pages after upgrading to load the updated Livewire scripts.
+
 ## 4.0.3 ( 2026-11-28 )
 
 ### What's Changed
