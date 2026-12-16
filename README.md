@@ -29,7 +29,7 @@ Build searchable, sortable, filterable and editable admin tables with Laravel, L
 
 - PHP 8.3+
 - [Laravel 12.74+ or 13.44.1+](https://laravel.com/docs/13.x)
-- [Livewire 4.3.5+](https://livewire.laravel.com/)
+- [Livewire 4.4.13+](https://livewire.laravel.com/)
 - Laravel Excel 4.x
 - [Tailwind](https://tailwindcss.com/)
 - [Alpine.js](https://alpinejs.dev/)
